@@ -2,7 +2,6 @@ Welcome to the mozilla wiki!
 
 **Sponsoring Barometer** 
    
-This sum was sponsored directly to bww bitwise works GmbH  
 last updated at 8th May 2013  
   
  * required sum € 10000 (100 %)

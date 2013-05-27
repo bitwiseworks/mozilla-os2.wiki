@@ -6,8 +6,8 @@ last updated at 27th May 2013
   
  * required sum € 10000 (100 %)
  * sponsored sum € 0 (0 %) directly to bww bitwise works GmbH
- * sponsored sum € 5140 (51.0 %)  via the Mensys sponsoring link
- * remaining sum € 4860 (49.0 %)
+ * sponsored sum € 5140 (51.4 %)  via the Mensys sponsoring link
+ * remaining sum € 4860 (48.6 %)
 
 The Mensys sponsor link is: http://www.mensys.com/shop/NetlabsJava6  
 To sponsor direct please write a mail to: info [at] bitwiseworks [dot] com

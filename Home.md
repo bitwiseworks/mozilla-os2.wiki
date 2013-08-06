@@ -2,12 +2,12 @@ Welcome to the mozilla wiki!
 
 **Sponsoring Barometer** 
    
-last updated at 5th July 2013  
+last updated at 5th August 2013  
   
  * required sum € 10000 (100 %)
  * sponsored sum € 50 (0.5 %) directly to bww bitwise works GmbH
- * sponsored sum € 6540 (65.4 %)  via the Mensys sponsoring link
- * remaining sum € 3410 (34.1 %)
+ * sponsored sum € 6590 (65.9 %)  via the Mensys sponsoring link
+ * remaining sum € 3360 (33.6 %)
 
 The Mensys sponsor link is: http://www.mensys.com/shop/NetlabsJava6  
 To sponsor direct please write a mail to: info [at] bitwiseworks [dot] com

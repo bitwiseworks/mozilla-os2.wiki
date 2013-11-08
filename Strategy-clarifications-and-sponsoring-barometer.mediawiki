@@ -10,7 +10,7 @@ We hope we could clarify these issues from our point of view.
 
 
 ====Sponsoring Barometer====
-last updated at 24th October 2013
+last updated at 8th November 2013
   
  * required sum € 10000 (100 %)
  * sponsored sum € 50 (0.5 %) directly to bww bitwise works GmbH

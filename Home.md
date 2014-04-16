@@ -2,7 +2,7 @@ Mozilla for OS/2 is a project on porting the series of [Mozilla](http://www.mozi
 
 The main focus of this project is to make recent versions of the [Firefox](http://www.mozilla.org/firefox/) browser available for OS/2. The current project target is **Firefox 24 ESR** (where ESR stands for [extended support release](http://www.mozilla.org/en-US/firefox/organizations/)). There are lots of major structural changes in the Mozilla code base since version 10 (the last one that runs on OS/2 at the present time). Version 17 ESR was chosen as a starting point to port all these pending changes to OS/2 because it incorporates most of these changes without being overloaded with dozens of small new features that would otherwise require additional porting time. Once version 17 is done, going from it to version 24 and above should be easy.
 
-**On 16.04.2014, a dev snapshot Firefox 24.0.3 for OS/2 is running**
+**On 16.04.2014, a dev snapshot of Firefox 24.0.3 for OS/2 is running**
 
 **On 19.02.2014, the second beta of Firefox 17.0.5 for OS/2 is released**. Visit [this page] (https://github.com/bitwiseworks/mozilla-os2/releases/tag/FIREFOX_17_0_5esr_RELEASE_OS2_Beta_2) for more information about the release and to download a binary package.
 

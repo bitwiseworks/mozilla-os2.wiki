@@ -14,7 +14,5 @@ Here are some screenshots:
 
 <a href="https://cloud.githubusercontent.com/assets/900726/3140245/f929a75c-e90f-11e3-8778-1eb1065884ca.png" target="_blank"><img src="https://cloud.githubusercontent.com/assets/900726/3140245/f929a75c-e90f-11e3-8778-1eb1065884ca.png" width="320"/></a>
 <a href="https://f.cloud.github.com/assets/900726/1465077/bd97f99a-455a-11e3-9eb9-692e2d3ddb00.png" target="_blank"><img src="https://f.cloud.github.com/assets/900726/1465077/bd97f99a-455a-11e3-9eb9-692e2d3ddb00.png" width="320"/></a>
-<a href="https://f.cloud.github.com/assets/900726/1465078/bff00796-455a-11e3-9867-18c5a711ba1a.png"  target="_blank"><img src="https://f.cloud.github.com/assets/900726/1465078/bff00796-455a-11e3-9867-18c5a711ba1a.png" width="320"/></a>
-<a href="https://cloud.githubusercontent.com/assets/900726/2713345/69b8bb88-c4e5-11e3-950a-a95b88fce3df.png" target="_blank"><img src="https://cloud.githubusercontent.com/assets/900726/2713345/69b8bb88-c4e5-11e3-950a-a95b88fce3df.png" width="320"/></a>
 
 Please keep in mind that Mozilla for OS/2 is a sponsored project. You can help it grow too. At [this page](/bitwiseworks/mozilla-os2/wiki/Strategy-clarifications-and-sponsoring-barometer) you will find more information about the project strategy and about the ways how you can participate in financial support.

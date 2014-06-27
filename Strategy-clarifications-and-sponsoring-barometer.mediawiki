@@ -10,12 +10,12 @@ We hope we could clarify these issues from our point of view.
 
 
 ====Sponsoring Barometer====
-last updated at 10th June 2014
+last updated at 27th June 2014
   
  * required sum € 10000 (100 %)
  * sponsored sum € 50 (0.5 %) directly to bww bitwise works GmbH
- * sponsored sum € 8190 (81.9 %)  via the Mensys sponsoring link
- * remaining sum € 1760 (17.6 %)
+ * sponsored sum € 8210 (82.1 %)  via the Mensys sponsoring link
+ * remaining sum € 1740 (17.4 %)
 
 The Mensys sponsor link is: http://www.mensys.com/shop/NetlabsJava6  
 To sponsor direct please write a mail to: info [at] bitwiseworks [dot] com
@@ -37,3 +37,4 @@ To sponsor direct please write a mail to: info [at] bitwiseworks [dot] com
  * R. Hvidsoe (150€ in week 15 2014)
  * Anchieri Giulio Mario (420€ in week 20 2014)
  * Tom Heite (100€ in week 24 2014)
+ * Fabrizio Pipoli (120€ week 26 2014)

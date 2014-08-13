@@ -9,7 +9,7 @@ There is another rumor going around: It is claimed that we do not want to upload
 We hope we could clarify these issues from our point of view.
 
 
-***Sponsoring Barometer***
+###Sponsoring Barometer###
 last updated at 21st July 2014
   
  * required sum € 10000 (100 %)
@@ -17,11 +17,12 @@ last updated at 21st July 2014
  * sponsored sum € 8230 (82.3 %)  via the Mensys sponsoring link
  * remaining sum € 1720 (17.2 %)
 
-We would be thankfull if you could support us and buy some sponsorunits at [our onlineshop] (http://www.bitwiseworks.com/shop/index.php.)
+We would be thankfull if you could support us and buy some sponsorunits at [our onlineshop] (http://www.bitwiseworks.com/shop/index.php).
+
 If something is not working please write a mail to: info [at] bitwiseworks [dot] com
 
 
-***Hall of fame***
+###Hall of fame###
 
  * Andreas Ludwig (500€ in week 24 2013)
  * SysStream, LLC (400€ in week 25 2013)

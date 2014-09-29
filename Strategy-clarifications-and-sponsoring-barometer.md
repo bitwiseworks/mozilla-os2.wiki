@@ -10,12 +10,12 @@ We hope we could clarify these issues from our point of view.
 
 
 ###Sponsoring Barometer###
-last updated at 26th August 2014
+last updated at 29th Septembre 2014
   
  * required sum € 10000 (100 %)
- * sponsored sum € 200 (2.0 %) directly to bww bitwise works GmbH
+ * sponsored sum € 480 (4.8 %) directly to bww bitwise works GmbH
  * sponsored sum € 8230 (82.3 %)  via the Mensys sponsoring link
- * remaining sum € 1720 (15.7 %)
+ * remaining sum € 1290 (12.9 %)
 
 We would be thankfull if you could support us and buy some sponsorunits at [our onlineshop] (http://www.bitwiseworks.com/shop/index.php).
 

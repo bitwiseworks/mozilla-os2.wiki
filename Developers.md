@@ -38,7 +38,7 @@ autoconf213
 
 ## Configure step
 
-Create a separate build directory along the source tree directory (referred to as `$SOURCE_ROOT` below) and do the following under `sh`:
+Create a separate build directory along the source tree directory (referred to as `$SOURCE_ROOT` below) and do the following under `sh` in that directory:
 ```
 export YASM=nasm
 export LIBJPEG_TURBO_AS=nasm
@@ -79,8 +79,10 @@ CONFIGURE_FLAGS="
 ```
 
 ## Make step
+
+Run the following under `sh` in the build directory (be patient, it may take many hours depending on your hardware configuration):
 ```
-run make -jN # N is the no. of CPUs + 1
-run make package # makes a .zip with binaries
-run make package-symbols # makes a .zip with symbols for binaries
+make -jN # N is the no. of CPUs + 1
+make package # makes a .zip with binaries
+make package-symbols # makes a .zip with symbols for binaries
 ```

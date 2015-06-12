@@ -25,6 +25,7 @@ yum install autoconf213
 yum install autoconf
 ```
 - Install RC 5 (`rc.exe` Version 5.00.007 Jan 30 2003) from OS/2 Toolkit 4.5 in `PATH`.
+- Make OS/2 Toolkit 4.5 headers available (e.g under `D:/Tools/OS2TK45/h`).
 
 ## Autoconf step
 

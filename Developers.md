@@ -11,7 +11,7 @@ There are the following branches in the OS/2 repository:
 
 # Building from sources
 
-These build instructions assume that you have the [RPM/YUM environment]((http://trac.netlabs.org/rpm/wiki)) up and running (eCS 2.2 Beta II and below provides it by default).
+These build instructions assume that you have the [RPM/YUM environment](http://trac.netlabs.org/rpm/wiki) up and running (eCS 2.2 Beta II and below provides it by default).
 
 ## Prerequisites
 

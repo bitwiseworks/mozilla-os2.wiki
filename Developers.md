@@ -26,6 +26,7 @@ yum install autoconf
 ```
 - Install RC 5 (`rc.exe` Version 5.00.007 Jan 30 2003) from OS/2 Toolkit 4.5 in `PATH`.
 - Make OS/2 Toolkit 4.5 headers available (e.g under `D:/Tools/OS2TK45/h`).
+- Increase the value of `VIRTUALADDRESSLIMIT` in `config.sys` (which is 1536 by default) to something like 2048, 2560 or the maximum, 3072. Otherwise you may get error `E3009` when linking `xul.dll` (out of memory condition).
 
 ## Autoconf step
 

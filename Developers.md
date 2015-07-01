@@ -19,7 +19,7 @@ These build instructions assume that you have the [RPM/YUM environment](http://t
 ```
 yum install netlabs-exp # for perl 5.16
 yum install ash nasm gcc gcc-wlink gcc-wrc kbuild-make m4 grep gawk perl python findutils tar pkgconfig perl-PathTools pthread-devel exceptq exceptq-devel
-yum install freetype freetype-devel fontconfig fontconfig-devel libjpeg-devel libpng-devel
+yum install freetype freetype-devel fontconfig fontconfig-devel libjpeg-devel libpng-devel libkai-devel
 yum install os2-base-unixtools-path # to have /usr/bin before /OS2
 yum install autoconf213
 yum install autoconf

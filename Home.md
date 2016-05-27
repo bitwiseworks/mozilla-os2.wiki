@@ -2,6 +2,8 @@ Mozilla for OS/2 is a project on porting the series of [Mozilla](http://www.mozi
 
 The main focus of this project is to make recent versions of the [Firefox](http://www.mozilla.org/firefox/) browser available for OS/2. The current project target is **Firefox 38 ESR** (where ESR stands for [extended support release](http://www.mozilla.org/en-US/firefox/organizations/)). There are lots of major structural changes in the Mozilla code base since version 31 (the last one that runs on OS/2 at the present time). Version 17 ESR was chosen as a starting point (in 2013 when we started) to port all these pending changes to OS/2 because it incorporates most of these changes without being overloaded with dozens of small new features that would otherwise require additional porting time.
 
+**On 27.05.2016, the seventh beta of Firefox, version 38.8.0 for OS/2 is released.** Visit [this page] (https://github.com/bitwiseworks/mozilla-os2/releases/tag/FIREFOX_38_8_0esr_RELEASE_OS2_Beta_7) for more information about the release and to download a binary package.
+
 **On 21.02.2016, the sixth beta of Firefox, version 38.2.1 for OS/2 is released.** Visit [this page] (https://github.com/bitwiseworks/mozilla-os2/releases/tag/FIREFOX_38_2_1esr_RELEASE_OS2_Beta_6) for more information about the release and to download a binary package.
 
 **On 24.07.2015, the fifth beta of Firefox, version 31.8.0 for OS/2 is released.** Visit [this page] (https://github.com/bitwiseworks/mozilla-os2/releases/tag/FIREFOX_31_8_0esr_RELEASE_OS2_Beta_5) for more information about the release and to download a binary package.

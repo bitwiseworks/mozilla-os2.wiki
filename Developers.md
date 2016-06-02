@@ -18,15 +18,24 @@ These build instructions assume that you have the [RPM/YUM environment](http://t
 - Install these packages using `yum`:
 ```
 yum install netlabs-exp # for perl 5.16
-yum install ash nasm gcc gcc-wlink gcc-wrc kbuild-make m4 grep gawk perl python findutils tar pkgconfig perl-PathTools pthread-devel exceptq exceptq-devel
-yum install freetype freetype-devel fontconfig fontconfig-devel libjpeg-devel libpng-devel libkai-devel
-yum install os2-base-unixtools-path # to have /usr/bin before /OS2
+yum install autoconf automake libtool
 yum install autoconf213
-yum install autoconf
+yum install ash nasm gcc gcc-wlink gcc-wrc kbuild-make m4 grep gawk perl python findutils tar pkgconfig perl-PathTools pthread-devel exceptq exceptq-devel
+yum install freetype-devel fontconfig-devel libjpeg-devel libpng-devel pixman-devel cairo-devel
+yum install pango-devel nspr-devel nss-devel nss-util-devel nss-softokn-devel libicu-devel
+yum install os2-base-unixtools-path # to have /usr/bin before /OS2
 ```
 - Install RC 5 (`rc.exe` Version 5.00.007 Jan 30 2003) from OS/2 Toolkit 4.5 in `PATH`.
 - Make OS/2 Toolkit 4.5 headers available (e.g under `D:/Tools/OS2TK45/h`).
 - Increase the value of `VIRTUALADDRESSLIMIT` in `config.sys` (which is 1536 by default) to something like 2048, 2560 or the maximum, 3072. Otherwise you may get error `E3009` (out of memory) when linking `xul.dll`.
+- Make sure this fragment is in `config.sys` (or in your top-level environment script):
+```
+SET SHELL=sh.exe
+SET EMXSHELL=sh.exe
+SET CONFIG_SHELL=sh.exe
+SET MAKESHELL=sh.exe
+SET EXECSHELL=sh.exe
+```
 
 ## Autoconf step
 

@@ -63,6 +63,11 @@ export CXXFLAGS="-march=i486 -mtune=i686"
 
 CONFIGURE_FLAGS="
     --disable-tests
+    --enable-system-cairo
+    --enable-system-pixman
+    --with-system-icu
+    --with-system-nspr
+    --with-system-nss
 "
 
 # Developer's release build

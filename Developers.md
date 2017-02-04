@@ -22,7 +22,7 @@ yum install autoconf automake libtool
 yum install autoconf213
 yum install ash nasm gcc gcc-wlink gcc-wrc kbuild-make m4 grep gawk perl python findutils tar pkgconfig perl-PathTools pthread-devel exceptq exceptq-devel
 yum install freetype-devel fontconfig-devel libjpeg-devel libpng-devel pixman-devel cairo-devel
-yum install pango-devel nspr-devel nss-devel nss-util-devel nss-softokn-devel libicu-devel
+yum install pango-devel nspr-devel nss-devel nss-util-devel nss-softokn-devel libicu-devel libvpx-devel
 yum install os2-base-unixtools-path # to have /usr/bin before /OS2
 ```
 - Install RC 5 (`rc.exe` Version 5.00.007 Jan 30 2003) from OS/2 Toolkit 4.5 in `PATH`.
@@ -50,6 +50,7 @@ autoconf213
 ## Configure step
 
 Create a separate build directory along the source tree directory (referred to as `$SOURCE_ROOT` below) and do the following under `sh` in that directory:
+
 ```
 export YASM=nasm
 export LIBJPEG_TURBO_AS=nasm
@@ -77,6 +78,7 @@ CONFIGURE_FLAGS="
     --with-system-icu
     --with-system-nspr
     --with-system-nss
+    --with-system-libvpx
 "
 
 # Developer's release build
@@ -97,6 +99,7 @@ CONFIGURE_FLAGS="
 ## Make step
 
 Run the following under `sh` in the build directory (be patient, it may take many hours depending on your hardware configuration):
+
 ```
 make -jN # N is the no. of CPUs + 1
 make package # makes a .zip with binaries

@@ -2,6 +2,8 @@ Mozilla for OS/2 is a project on porting the series of [Mozilla](http://www.mozi
 
 The main focus of this project is to make recent versions of the [Firefox](http://www.mozilla.org/firefox/) browser available for OS/2. The current project target is **Firefox 45 ESR** (where ESR stands for [extended support release](http://www.mozilla.org/en-US/firefox/organizations/)). There are lots of major structural changes in the Mozilla code base since version 31 (the last one that runs on OS/2 at the present time). Version 17 ESR was chosen as a starting point (in 2013 when we started) to port all these pending changes to OS/2 because it incorporates most of these changes without being overloaded with dozens of small new features that would otherwise require additional porting time.
 
+**On 21.05.2018, Firefox version 45.9.0 for OS/2 GA2 is released.** Visit [this page](https://github.com/bitwiseworks/mozilla-os2/releases/tag/FIREFOX_45_9_0esr_RELEASE_OS2_GA2) for more information about the release and to download a binary package.
+
 **On 18.04.2018, Firefox version 45.9.0 for OS/2 GA1.1 is released.** Visit [this page](https://github.com/bitwiseworks/mozilla-os2/releases/tag/FIREFOX_45_9_0esr_RELEASE_OS2_GA1_1) for more information about the release and to download a binary package.
 
 **On 05.10.2017, Firefox version 45.9.0 for OS/2 GA is released.** Visit [this page](https://github.com/bitwiseworks/mozilla-os2/releases/tag/FIREFOX_45_9_0esr_RELEASE_OS2_GA) for more information about the release and to download a binary package.
